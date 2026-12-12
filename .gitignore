@@ -1,0 +1,22 @@
+# Blender auto-save & backup files
+*.blend1
+*.blend2
+*.blend3
+*.blend4
+*.blend5
+*.blend@
+blender.crash.txt
+
+# GIS temporary tile & download caches (keep only canonical mingxiang.osm)
+gis_cache/*
+!gis_cache/mingxiang.osm
+
+# Python bytecode & temp files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS metadata
+.DS_Store
+Thumbs.db
+desktop.ini
